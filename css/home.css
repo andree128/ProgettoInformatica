@@ -1,0 +1,123 @@
+.banner {
+    height: 120px;
+    position: relative;
+    background-image: url("../img/tuttiPokemon.jpg");
+    background-position: center;
+    background-size: cover; 
+    box-shadow: 0 4px 10px #dedee2;
+    border-bottom: 3px solid #d62a39;
+}
+
+
+.banner h1 {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    margin: 0;
+    width: 350px;
+    max-width: 80%;
+}
+
+.banner h1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+main {
+    width: 100%;
+    margin: 0;
+    padding: 6rem 5% 2.5rem;
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.7),
+        rgba(255, 255, 255, 0.7)
+    ), url("../img/sfondo.png");
+
+    background-size: 800px;
+    background-repeat: repeat;
+    background-position: center;
+}
+
+.pokeball {
+    width: 12rem;
+    height: 12rem;
+    margin: 0 auto;
+    background-image: url("../img/pokeball-aperta.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.menu-principale {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 90%;
+    max-width: 1400px;
+    margin: 30px auto;
+    gap: 30px;
+    padding-top: 2.5rem;
+}
+
+
+.menu-principale section {
+    background-color: #ffe3e5;
+    border: 2px solid #dd3041;
+    corner-shape: bevel round;
+    border-radius: 1.4rem;
+    text-align: center;
+    padding: 25px;
+}
+
+.menu-principale h2 {
+    margin: 0 0 0.6rem;
+    color: #9c1626;
+    font-size: 1.8rem;
+    font-weight: 900;
+}
+
+.menu-principale ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-principale li {
+    border-top: 1px solid #f3b4bb;
+}
+
+.menu-principale a {
+    display: block;
+    padding: 0.8rem 0.25rem;
+    color: #37242a;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 0.7rem;
+}
+
+.menu-principale a:hover, .menu-principale a:focus {
+    background-color: #b51c2d;
+    color: white;
+}
+
+@media (max-width: 50rem) {
+    .banner {
+        height: 8rem;
+    }
+
+    main {
+        padding-top: 3rem;
+    }
+
+    .pokeball {
+        width: 9rem;
+        height: 9rem;
+    }
+
+    .menu-principale {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        padding-top: 1rem;
+    }
+}

@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    background-color: white;
+    color: #242630;
+    font-family: "Nunito", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+}
+
+.barra-superiore, .barra-superiore a, .barra-superiore form {
+    display: flex;
+    align-items: center;
+}
+
+.barra-superiore {
+    background-color: #ffe3e5;
+    padding: 5px 4%;
+    gap: 1.25rem;
+    border-bottom: 3px solid #d62a39;
+}
+
+.barra-superiore a {
+    color: #242630;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 900;
+    gap: 0.5rem;
+}
+
+.barra-superiore img {
+    width: 3.5rem;
+    height: auto;
+}
+
+.barra-superiore form {
+    margin-left: auto;
+    border: 2px solid #c9cbd1;
+    border-radius: 2rem;
+    padding: 2px;
+}
+
+.barra-superiore input {
+    width: 10rem;
+    font: inherit;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border: none;
+    border-radius: 2rem;
+}
+
+.barra-superiore input::placeholder {
+    font-size: 0.75rem;
+}
+
+.barra-superiore button {
+    background-color: #bd2031;
+    border: none;
+    color: white;
+    border-radius: 2rem;
+    font-weight: 800;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+}
+
+.barra-superiore .icona-profilo {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    padding: 1rem 5%;
+    border-top: 2px solid #df3443;
+    font-size: 0.9rem;
+}
+
+footer address {
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: #a7192a;
+}
+
+@media (max-width: 42rem) {
+    .barra-superiore {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.5rem;
+    }
+
+    .barra-superiore form {
+        order: 1;
+        width: 100%;
+    }
+
+    .barra-superiore input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
